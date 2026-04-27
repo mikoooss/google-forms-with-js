@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Forms</title>
+</head>
+<body>
+    <nav class="first-nav">
+        <div class="left-nav">
+            <img src="images/icons8-menu-50 (1).png" class="menu-icon">
+            <img src="images/icons8-google-forms-50.png" class="forms-icon">
+            <h3>Forms</h3>
+        </div>
+        <div class="search-div">
+            <img src="images/icons8-search-50.png" class="search-icon">
+            <input type="text" placeholder="Search">
+        </div>
+        <div class="right-nav">
+            <div class="main-btn"></div>
+            <div class="profile">M</div>
+        </div>
+    </nav>
+    <nav class="second-nav hidden">
+        <div>
+            <div class="first">
+            <h2>Google Forms</h2>
+        </div>
+        <div class="second">
+            <div class="icon-text">
+                <img src="images/icons8-google-docs-50.png" class="icon">
+                <h3>Docs</h3>
+            </div>
+            <div class="icon-text">
+                <img src="images/icons8-google-sheets-50.png" class="icon">
+                <h3>Sheets</h3>
+            </div>
+            <div class="icon-text">
+                <img src="images/icons8-google-slides-50.png" class="icon">
+                <h3>Slides</h3>
+            </div>
+            <div class="icon-text">
+                <img src="images/icons8-google-forms-50.png" class="icon">
+                <h3>Forms</h3>
+            </div>
+        </div>
+        <div class="third">
+            <div class="icon-text">
+                <img src="images/icons8-settings-50.png" class="icon">
+                <h3>Settings</h3>
+            </div>
+            <div class="icon-text">
+                <img src="images/icons8-help-50.png" class="icon">
+                <h3>Help & Feedback</h3>
+            </div>
+        </div>
+        <div class="fourth">
+            <div class="icon-text">
+                <img src="images/icons8-google-drive-50.png" class="icon">
+                <h3>Drive</h3>
+            </div>
+        </div>
+        </div>
+        <div class="fifth">
+            <p>Privacy Policy</p>
+            <p>Terms of Service</p>
+        </div>
+    </nav>
+    <div class="start">
+        <div class="start-texts">
+            <h4>Start a new form</h4>
+            <h4>Template gallery</h4>
+        </div>
+        <div class="windows">
+            <div>
+                <div class="window"><p>+</p></div>
+                <p class="p-text">Blank form</p>
+            </div>
+            <div>
+                <div class="window"></div>
+                <p class="p-text">Contact Information</p>
+            </div>
+            <div>
+                <div class="window"></div>
+                <p class="p-text">RSVP</p>
+            </div>
+            <div>
+                <div class="window"></div>
+                <p class="p-text">Party Invite</p>
+            </div>
+            <div>
+                <div class="window"></div>
+                <p class="p-text">T-Shirt-Sign Up</p>
+            </div>
+            <div>
+                <div class="window"></div>
+                <p class="p-text">Event Registration</p>
+            </div>
+        </div>
+    </div>
+    <div class="recent">
+        <div class="recent-texts">
+            <h4>Recent forms</h4>
+            <div class="right-recent">
+                <div class="right-first-recent">
+                    <h4>Owned by anyone</h4>
+                    <img src="images/icons8-arrow-down-50 (1).png" class="arrow-icon">
+                </div>
+                <div class="right-second-recent">
+                    <img src="images/icons8-table-50.png" class="table-icon">
+                    <img src="images/icons8-sort-50 (1).png" class="sort-icon">
+                    <img src="images/icons8-folder-50.png" class="folder-icon">
+                </div>
+            </div>
+        </div>
+        <div class="container-recent">
+            <h3>No forms yet</h3>
+            <p>Select a blank form or choose another template above to get started</p>
+        </div>
+    </div>
+    <style>
+        body {
+            margin: 0;
+            font-family: sans-serif;
+        }
+        .second-nav {
+            position: absolute;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            background-color: white;
+            height: 100%;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            box-shadow: 0 0px 20px -10px black;
+            width: 20%;
+        }
+        .first, .second, .third, .fourth {
+            padding-left: 20px;
+            padding-right: 80px;
+        }
+        .first, .second, .third, .fourth {
+            border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+        }
+        .fifth {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            text-wrap: nowrap;
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+        .icon-text {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .icon {
+            width: 35px;
+        }
+        .hidden {
+            display: none;
+            transition: 0.2s ease;
+        }
+        .left-nav {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .main-btn {
+            background-color: black;
+            width: 35px;
+            height: 35px;
+            border-radius: 25%;
+        }
+        .search-div {
+            background-color: #F0F4F9;
+            padding: 10px;
+            width: 40%;
+            display: flex;
+            justify-content: center ;
+            align-items: center;
+            gap: 10px;
+            border-radius: 25px;
+            transition: 0.3s ease;
+        }
+        .search-icon {
+            width: 20px;
+        }
+        input {
+            width: 100%;
+            background-color: transparent;
+            border: none;
+            outline: none;
+            font-size: 17px;
+        }
+        .search-div:focus-within {
+            background-color: white;
+            box-shadow: 0 4px 10px rgb(0, 0, 0, 0.2);
+            transition: 0.3s ease;
+        }
+        .profile {
+            background-color: #AB47BC;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 18px;
+            color: white;
+            border-radius: 50%;
+            width: 35px;
+            height: 35px;
+        }
+        .menu-icon {
+            width: 25px;
+        }
+        .forms-icon {
+            width: 40px;
+        }
+        .right-nav {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .first-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+        }
+        .start {
+            display: flex;
+            flex-direction: column;
+            padding-left: clamp(5%, 10%, 15%);
+            padding-right: clamp(5%, 10%, 15%);
+            background-color: #F0F4F9;
+        }
+        .recent {
+            display: flex;
+            flex-direction: column;
+            padding-left: clamp(5%, 10%, 15%);
+            padding-right: clamp(5%, 10%, 15%);
+        }
+        .window {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 90px;
+            width: 150px;
+            height: 120px;
+            border: 1px solid rgba(0, 0, 0, 0.2);
+            background-color: white;
+            border-radius: 5px;
+        }
+        .windows {
+            display: flex;
+            justify-content: space-between;
+        }
+        .start-texts {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .p-text {
+            font-size: 14px;
+        }
+        .recent-texts {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .right-recent {
+            display: flex;
+            gap: 200px;
+        }
+        .right-first-recent {
+            display: flex;
+            align-items: center;
+        }
+        .right-second-recent {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .arrow-icon {
+            width: 14px;
+        }
+        .folder-icon, .table-icon, .sort-icon {
+            width: 25px;
+        }
+        .container-recent {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 0;
+            margin: 0;
+            border-radius: 5px;
+            border: 1px solid rgba(0, 0, 0, 0.2 );
+        }
+    </style>
+    <script>
+        const body = document.querySelector('body')
+        const menuIcon = document.querySelector('.menu-icon')
+        const secondNav = document.querySelector('.second-nav')
+        menuIcon.addEventListener('click', function(e) {
+            e.stopPropagation()
+            secondNav.classList.add('transition')
+            secondNav.classList.toggle('hidden')
+        })
+        document.addEventListener('click', function() {
+            secondNav.classList.add('transition')
+            secondNav.classList.add('hidden')
+        })
+        secondNav.addEventListener('click', function(e) {
+            e.stopPropagation()
+        })
+    </script>
+</body>
+</html>
